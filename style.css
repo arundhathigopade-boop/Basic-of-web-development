@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+    color: white;
+    padding: 30px;
+}
+
+/* Shining Heading */
+.shine {
+    background: linear-gradient(90deg, yellow, white, yellow);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+}
+
+/* Blinking Text */
+.blink {
+    font-size: 18px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Navigation */
+nav {
+    background: #333;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #e64a19;
+}
+
+/* Images */
+img {
+    width: 120px;
+    margin: 20px;
+}
+
+/* Floating Image */
+.float-img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-25px); }
+    100% { transform: translateY(0); }
+}
+
+/* Rotating Image */
+.rotate-img {
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Bouncing Image */
+.bounce-img {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-30px); }
+}
+
+/* Scrolling Text */
+.scroll {
+    background: #ffeb3b;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    padding: 15px;
+}
